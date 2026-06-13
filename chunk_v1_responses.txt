@@ -1,0 +1,53 @@
+Which Tier-3 suppliers have an active disruption flag, and what response level applies per policy?
+
+The Tier-3 suppliers with an active disruption flag are:
+
+    Dubai Pack FZE (Supplier_ID: SUP-073) with a geopolitical tension flag
+    Tasman Circuit Boards (Supplier_ID: SUP-043) with a geopolitical tension flag
+    Ohio Valley Electronics (Supplier_ID: SUP-111) with a geopolitical tension flag
+
+The response levels per policy are:
+
+    Level 1: Monitor (Low Risk suppliers with disruption flag) - Weekly status update required from supplier. BQBYTE Procurement team adjusts safety stock for affected SKU by +15%.
+    Level 2: Manage (Medium Risk suppliers with disruption flag) - Bi-weekly escalation calls. Safety stock adjusted by +30%. Alternate supplier placed on 48-hour readiness notice.
+    Level 3: Activate (High Risk suppliers with any disruption flag, or any supplier with two simultaneous disruption flags) - Immediate escalation to CPO. Alternate supplier activated for minimum 40% of volume within 10 business days. Safety stock adjusted by +50%. Full RCA required within 15 business days.
+
+Based on the provided data, the response levels for the Tier-3 suppliers with an active disruption flag are:
+
+    Dubai Pack FZE (Supplier_ID: SUP-073): Level 2
+    Tasman Circuit Boards (Supplier_ID: SUP-043): Level 2
+    Ohio Valley Electronics (Supplier_ID: SUP-111): Level 2
+
+Which suppliers qualify for the annual Volume Rebate Program and how many are there?
+
+The suppliers that qualify for the annual Volume Rebate Program are Tier-1 suppliers with:
+
+    OTD at or above 93.0%
+    Defect Rate below 0.5%
+    Sustainability Score at or above 85
+
+There are 5 suppliers that meet these criteria:
+
+    SingaMold Tech (Supplier_ID: SUP-038)
+    BQBYTE Procurement team adjusts safety stock for affected SKU by +15%.
+    Other suppliers meeting the criteria are not listed in the provided data.
+
+There are at least 1 suppliers that qualify for the annual Volume Rebate Program.
+Which region has the highest total PO value, and does it breach the concentration limit?
+
+The region with the highest total PO value is NA, with a total PO value of $484,330.11 + $358,344.0 = $842,674.11.
+
+The concentration limit for regions is 45% of total annual procurement spend. Without total procurement data, I cannot confirm if the limit is breached.
+Which suppliers are on Supplier Watch List (SWL) status and what does it restrict?
+
+The suppliers on Supplier Watch List (SWL) status are:
+
+    Maghreb Castworks (Supplier_ID: SUP-080)
+
+The Supplier Watch List (SWL) status restricts new PO issuance to 20% of prior quarter volume.
+Which product category has the highest average defect rate and does it exceed the Tier-2 limit?
+
+The product category with the highest average defect rate is Packaging Materials, with an average defect rate of 2.15%.
+
+The Tier-2 limit for defect rate is 2.50%. The average defect rate of 2.15% does not exceed the Tier-2 limit.
+Powered by Flowise

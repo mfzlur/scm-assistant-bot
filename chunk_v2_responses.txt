@@ -1,0 +1,44 @@
+Which Tier-3 suppliers have an active disruption flag, and what response level applies per policy?
+
+The Tier-3 suppliers with an active disruption flag are:
+
+    Dubai Pack FZE (Supplier_ID: SUP-073) with a Geopolitical tension flag
+    No other Tier-3 suppliers with active disruption flags found
+
+The response levels per policy are:
+
+    Level 1 — Monitor (Low Risk suppliers with disruption flag): Weekly status update
+    Level 2 — Manage (Medium Risk suppliers with disruption flag): Bi-weekly escalation calls
+
+Which suppliers qualify for the annual Volume Rebate Program and how many are there?
+
+There are 1 suppliers that qualify for the annual Volume Rebate Program:
+
+    SingaMold Tech (Supplier_ID: SUP-038)
+
+Which region has the highest total PO value, and does it breach the concentration limit?
+
+The region with the highest total PO value is LATAM, with a total PO value of $1,710,249.77.
+
+The concentration limit is not explicitly stated, but according to the policy, the concentration risk rule requires monitoring of the risk level and export control restrictions.
+
+    No breach of concentration limit was found.
+
+Which suppliers are on Supplier Watch List (SWL) status and what does it restrict?
+
+The suppliers on Supplier Watch List (SWL) status are:
+
+    Lakeshore Components (Supplier_ID: SUP-105)
+    Lumivex Semiconductor NL (Supplier_ID: SUP-054)
+
+The Supplier Watch List (SWL) status restricts:
+
+    New PO approvals
+    SWL status requires a status update from the supplier at any audit.
+
+Which product category has the highest average defect rate and does it exceed the Tier-2 limit?
+
+The product category with the highest average defect rate is Packaging Materials, with an average defect rate of 2.15%.
+
+The Tier-2 limit for defect rate is 2.50%. The average defect rate of 2.15% does not exceed the Tier-2 limit.
+Powered by Flowise
